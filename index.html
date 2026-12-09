@@ -779,7 +779,13 @@ window.I18N = {
 
     alumnoH: "Datos del alumno/a",
     alumnoLead: "Aparecen en el Excel y en el PDF. Nada sale de este dispositivo: la app funciona sin conexión.",
-    fNombre: "Nombre y apellidos", fCurso: "Curso", fGrupo: "Grupo", fCursoEsc: "Curso escolar", fTutor: "Tutor/a",
+    fNombre: "Nombre y apellidos, iniciales o NIA", fNombreHint: "Usa solo los datos necesarios (RGPD, art. 5.1.c): para un borrador bastan las iniciales o el NIA.",
+    famH: "Familia y alumno/a", famLead: "Las familias tienen que recibir información continua y accesible sobre las medidas, y se tiene que escuchar su opinión y, siempre que sea posible, la del alumno/a (Orden 20/2019, art. 10.4 y 10.5). Estos datos solo aparecen en el PDF: no se guardan en el Excel.",
+    fFamFecha: "Fecha en que se informó a la familia", fFamOp: "Opinión de la familia", fAlumOp: "Opinión del alumno/a",
+    fResp: "Responsable(s)", phResp: "p. ej. tutora, equipo docente, PT, AL, orientación", fBarr: "Barrera que aborda", phBarr: "Barrera de acceso, aprendizaje o participación detectada (p. ej. resultado del DEBA)",
+    lResp: "Responsables", lBarr: "Barrera que aborda",
+    phResInf: "Evidencias de la observación y de la documentación pedagógica (Decreto 100/2022, art. 26)…",
+    cFam: "No consta la fecha en que se informó a la familia (Orden 20/2019, art. 10.4).", fCurso: "Curso", fGrupo: "Grupo", fCursoEsc: "Curso escolar", fTutor: "Tutor/a",
     fCentro: "Centro educativo", fCentroHint: "Opcional. Solo aparece en el PDF y se recuerda para el próximo alumno/a.",
     phCurso: "p. ej. 3º Primaria", phGrupo: "p. ej. A",
     etapa: "Etapa detectada", etapas: {INF: "Infantil", PRI: "Primaria", ESO: "ESO", BACH: "Bachillerato", FP: "FP", FPA: "FPA"},
@@ -815,8 +821,10 @@ window.I18N = {
     cNombre: "Falta el nombre del alumno/a.", cFi: n => `${n} medida${n === 1 ? "" : "s"} sin fecha de inicio.`,
     cOtros: n => `${n} medida${n === 1 ? "" : "s"} «Otros» sin especificar.`, cNada: "No hay ninguna medida elegida.",
     cOk: "Todo listo para exportar.",
+    cPermInf: "La permanencia de un año más no existe en Educación Infantil (Orden 20/2019, art. 30.1). La prórroga en el segundo ciclo es de nivel IV, con informe sociopsicopedagógico (art. 33): quítala de esta lista.",
+    cPermPlan: "La permanencia exige un plan específico de refuerzo (Orden 20/2019, arts. 30.5 y 15.5): elige también la medida de refuerzo pedagógico que corresponda.",
     dExcel: "Descargar Excel", dPdf: "Descargar PDF", generando: "Generando…",
-    rgpd: "Documento con datos personales de alumnado: custodiar conforme al RGPD y la LOPDGDD (uso interno del centro).",
+    rgpd: "Documento con datos personales de alumnado: custodiar conforme al RGPD y la LOPDGDD (uso interno del centro). En un ordenador compartido, pulsa «Nuevo» al terminar para borrar el borrador.",
 
     qEs: "Qué es", ejemplo: "Ejemplo de aplicación", formaParte: "Forma parte de", sugeridaPara: "Sugerida para", valorarEn: "A valorar en",
     elegir: "Elegir esta medida", quitarSel: "Quitar de la selección", cerrar: "Cerrar",
@@ -850,7 +858,13 @@ window.I18N = {
 
     alumnoH: "Dades de l'alumne/a",
     alumnoLead: "Apareixen en l'Excel i en el PDF. Res no ix d'aquest dispositiu: l'aplicació funciona sense connexió.",
-    fNombre: "Nom i cognoms", fCurso: "Curs", fGrupo: "Grup", fCursoEsc: "Curs escolar", fTutor: "Tutor/a",
+    fNombre: "Nom i cognoms, inicials o NIA", fNombreHint: "Usa només les dades necessàries (RGPD, art. 5.1.c): per a un esborrany n'hi ha prou amb les inicials o el NIA.",
+    famH: "Família i alumne/a", famLead: "Les famílies han de rebre informació contínua i accessible sobre les mesures, i s'ha d'escoltar la seua opinió i, sempre que siga possible, la de l'alumne/a (Ordre 20/2019, art. 10.4 i 10.5). Aquestes dades només apareixen en el PDF: no es guarden en l'Excel.",
+    fFamFecha: "Data en què es va informar la família", fFamOp: "Opinió de la família", fAlumOp: "Opinió de l'alumne/a",
+    fResp: "Responsable(s)", phResp: "p. ex. tutora, equip docent, PT, AL, orientació", fBarr: "Barrera que aborda", phBarr: "Barrera d'accés, aprenentatge o participació detectada (p. ex. resultat del DEBA)",
+    lResp: "Responsables", lBarr: "Barrera que aborda",
+    phResInf: "Evidències de l'observació i de la documentació pedagògica (Decret 100/2022, art. 26)…",
+    cFam: "No consta la data en què es va informar la família (Ordre 20/2019, art. 10.4).", fCurso: "Curs", fGrupo: "Grup", fCursoEsc: "Curs escolar", fTutor: "Tutor/a",
     fCentro: "Centre educatiu", fCentroHint: "Opcional. Només apareix en el PDF i es recorda per al pròxim alumne/a.",
     phCurso: "p. ex. 3r Primària", phGrupo: "p. ex. A",
     etapa: "Etapa detectada", etapas: {INF: "Infantil", PRI: "Primària", ESO: "ESO", BACH: "Batxillerat", FP: "FP", FPA: "FPA"},
@@ -886,8 +900,10 @@ window.I18N = {
     cNombre: "Falta el nom de l'alumne/a.", cFi: n => `${n} mesura${n === 1 ? "" : "es"} sense data d'inici.`,
     cOtros: n => `${n} mesura${n === 1 ? "" : "es"} «Altres» sense especificar.`, cNada: "No hi ha cap mesura triada.",
     cOk: "Tot a punt per a exportar.",
+    cPermInf: "La permanència d'un any més no existeix en Educació Infantil (Ordre 20/2019, art. 30.1). La pròrroga en el segon cicle és de nivell IV, amb informe sociopsicopedagògic (art. 33): lleva-la d'aquesta llista.",
+    cPermPlan: "La permanència exigeix un pla específic de reforç (Ordre 20/2019, arts. 30.5 i 15.5): tria també la mesura de reforç pedagògic que corresponga.",
     dExcel: "Baixa l'Excel", dPdf: "Baixa el PDF", generando: "S'està generant…",
-    rgpd: "Document amb dades personals d'alumnat: custodiar d'acord amb el RGPD i la LOPDGDD (ús intern del centre).",
+    rgpd: "Document amb dades personals d'alumnat: custodiar d'acord amb el RGPD i la LOPDGDD (ús intern del centre). En un ordinador compartit, prem «Nou» en acabar per a esborrar l'esborrany.",
 
     qEs: "Què és", ejemplo: "Exemple d'aplicació", formaParte: "Forma part de", sugeridaPara: "Suggerida per a", valorarEn: "Per valorar en",
     elegir: "Tria aquesta mesura", quitarSel: "Lleva-la de la selecció", cerrar: "Tanca",
@@ -989,28 +1005,32 @@ window.XLSX_VA_FORMULAS = [
 
 /* Resumen de normativa (ventana «Normativa»). */
 window.NORMATIVA = {
-  es: `<p>La respuesta educativa para la inclusión en la Comunitat Valenciana se regula, principalmente, en el <b>Decreto 104/2018</b>, de 27 de julio, por el que se desarrollan los principios de equidad y de inclusión en el sistema educativo valenciano, y en la <b>Orden 20/2019</b>, de 30 de abril, por la que se regula la organización de la respuesta educativa para la inclusión del alumnado en los centros sostenidos con fondos públicos.</p>
-<p>La respuesta se organiza en <b>cuatro niveles</b> complementarios:</p>
+  es: `<p>La respuesta educativa para la inclusión se regula, principalmente, en el <b>Decreto 104/2018</b>, de 27 de julio (art. 14, niveles de respuesta), y en la <b>Orden 20/2019</b>, de 30 de abril, <b>modificada por la Orden 10/2023</b>, de 22 de mayo (disposición final primera). Para el curso 2026-2027 se aplican además las instrucciones de inicio de curso (Resolución de 15 de julio de 2026, DOGV 10407).</p>
+<p>La respuesta se organiza en <b>cuatro niveles</b> sumatorios y progresivos:</p>
 <ul>
-<li><b>Nivel I</b>: medidas de centro dirigidas a toda la comunidad educativa (planificación, organización, colaboración con las familias y el entorno).</li>
-<li><b>Nivel II</b>: medidas dirigidas a todo el grupo-clase y previstas en las programaciones; el alumno/a se beneficia de ellas junto con sus compañeros/as.</li>
-<li><b>Nivel III</b>: medidas personalizadas para un alumno/a o un grupo que necesita una respuesta diferenciada, con los recursos ordinarios del centro.</li>
-<li><b>Nivel IV</b>: medidas personalizadas que requieren recursos especializados adicionales (por ejemplo, adaptaciones curriculares individuales significativas); requieren evaluación sociopsicopedagógica.</li>
+<li><b>Nivel I</b>: medidas de centro dirigidas a toda la comunidad educativa (PEC y PAM).</li>
+<li><b>Nivel II</b>: medidas generales para todo el grupo-clase, con apoyos ordinarios. Se concretan en las programaciones de aula, el plan de acción tutorial y el plan de igualdad y convivencia; las planifica y evalúa el equipo educativo, coordinado por el tutor/a.</li>
+<li><b>Nivel III</b>: medidas para el alumnado que requiere una respuesta diferenciada, individualmente o en grupo, con apoyos ordinarios adicionales.</li>
+<li><b>Nivel IV</b>: medidas personalizadas con apoyos especializados adicionales; requieren evaluación sociopsicopedagógica.</li>
 </ul>
-<p>Las medidas de nivel III las decide el equipo educativo, coordinado por el tutor/a y con el asesoramiento de los servicios de orientación. Se registran en ITACA, se revisan periódicamente y se valoran al final de cada trimestre o del curso. Cuando procede, se concretan en el Plan de Actuación Personalizado (PAP).</p>
-<p>Las medidas de nivel II que se registran para el alumno/a son las que se aplican en su grupo y que contribuyen a eliminar las barreras detectadas para su acceso, participación y aprendizaje.</p>
-<p class="nota">Resumen orientativo. Consulta siempre el texto vigente en el DOGV y las instrucciones de inicio de curso.</p>`,
-  va: `<p>La resposta educativa per a la inclusió a la Comunitat Valenciana es regula, principalment, en el <b>Decret 104/2018</b>, de 27 de juliol, pel qual es desenvolupen els principis d'equitat i d'inclusió en el sistema educatiu valencià, i en l'<b>Ordre 20/2019</b>, de 30 d'abril, per la qual es regula l'organització de la resposta educativa per a la inclusió de l'alumnat en els centres sostinguts amb fons públics.</p>
-<p>La resposta s'organitza en <b>quatre nivells</b> complementaris:</p>
+<p><b>Qué se registra con esta aplicación.</b> Según las instrucciones 2026-2027 (apartado 4.2.2.1.d.3), el <b>tutor/a</b> registra en ITACA las medidas de nivel II y las de nivel III que <b>no</b> requieren evaluación sociopsicopedagógica, acordadas en las reuniones del equipo educativo y en las sesiones de evaluación. La <b>dirección</b> registra las de nivel III que sí la requieren y las de nivel IV, con la colaboración de orientación; orientación registra las NEAE en el informe sociopsicopedagógico.</p>
+<p>Requiere evaluación sociopsicopedagógica, entre otras, el <b>enriquecimiento curricular para el alumnado con altas capacidades</b> (nivel III), y todas las medidas de nivel IV (Orden 20/2019, art. 5.3, en la redacción de la Orden 10/2023). Por eso no aparecen aquí.</p>
+<p><b>Familias.</b> Las familias tienen que recibir información continua y accesible sobre las medidas, y su opinión, y siempre que sea posible la del alumno/a, se tiene que escuchar en la toma de decisiones (Orden 20/2019, art. 10.4 y 10.5).</p>
+<p><b>Educación Infantil.</b> Las medidas de nivel II y III se aplican en todas las etapas (Orden 20/2019, arts. 14.3 y 15.1; Decreto 100/2022, art. 21). Para el alumnado de Infantil con dificultades manifiestas de aprendizaje se aplican programas de estimulación cognitiva y del lenguaje y medidas de nivel II y III; ante dificultades de lenguaje y comunicación se priorizan dentro del aula ordinaria, con el asesoramiento de AL o PT (instrucciones 2026-2027, apartado 6.1.5.6, puntos 10 y 11). La permanencia de un año más no existe en Infantil: la prórroga en el segundo ciclo es una medida de nivel IV para alumnado con NEE (Orden 20/2019, art. 33).</p>
+<p class="nota">Resumen orientativo. Consulta siempre el texto vigente en el DOGV.</p>`,
+  va: `<p>La resposta educativa per a la inclusió es regula, principalment, en el <b>Decret 104/2018</b>, de 27 de juliol (art. 14, nivells de resposta), i en l'<b>Ordre 20/2019</b>, de 30 d'abril, <b>modificada per l'Ordre 10/2023</b>, de 22 de maig (disposició final primera). Per al curs 2026-2027 s'apliquen, a més, les instruccions d'inici de curs (Resolució de 15 de juliol de 2026, DOGV 10407).</p>
+<p>La resposta s'organitza en <b>quatre nivells</b> sumatoris i progressius:</p>
 <ul>
-<li><b>Nivell I</b>: mesures de centre adreçades a tota la comunitat educativa (planificació, organització, col·laboració amb les famílies i l'entorn).</li>
-<li><b>Nivell II</b>: mesures adreçades a tot el grup-classe i previstes en les programacions; l'alumne/a se'n beneficia juntament amb els seus companys/es.</li>
-<li><b>Nivell III</b>: mesures personalitzades per a un alumne/a o un grup que necessita una resposta diferenciada, amb els recursos ordinaris del centre.</li>
-<li><b>Nivell IV</b>: mesures personalitzades que requereixen recursos especialitzats addicionals (per exemple, adaptacions curriculars individuals significatives); requereixen avaluació sociopsicopedagògica.</li>
+<li><b>Nivell I</b>: mesures de centre adreçades a tota la comunitat educativa (PEC i PAM).</li>
+<li><b>Nivell II</b>: mesures generals per a tot el grup-classe, amb suports ordinaris. Es concreten en les programacions d'aula, el pla d'acció tutorial i el pla d'igualtat i convivència; les planifica i avalua l'equip educatiu, coordinat pel tutor/a.</li>
+<li><b>Nivell III</b>: mesures per a l'alumnat que requereix una resposta diferenciada, individualment o en grup, amb suports ordinaris addicionals.</li>
+<li><b>Nivell IV</b>: mesures personalitzades amb suports especialitzats addicionals; requereixen avaluació sociopsicopedagògica.</li>
 </ul>
-<p>Les mesures de nivell III les decideix l'equip educatiu, coordinat pel tutor/a i amb l'assessorament dels serveis d'orientació. Es registren en ITACA, es revisen periòdicament i es valoren al final de cada trimestre o del curs. Quan escau, es concreten en el Pla d'Actuació Personalitzat (PAP).</p>
-<p>Les mesures de nivell II que es registren per a l'alumne/a són les que s'apliquen en el seu grup i que contribueixen a eliminar les barreres detectades per al seu accés, participació i aprenentatge.</p>
-<p class="nota">Resum orientatiu. Consulta sempre el text vigent en el DOGV i les instruccions d'inici de curs.</p>`
+<p><b>Què es registra amb aquesta aplicació.</b> Segons les instruccions 2026-2027 (apartat 4.2.2.1.d.3), el <b>tutor/a</b> registra en ITACA les mesures de nivell II i les de nivell III que <b>no</b> requereixen avaluació sociopsicopedagògica, acordades en les reunions de l'equip educatiu i en les sessions d'avaluació. La <b>direcció</b> registra les de nivell III que sí que la requereixen i les de nivell IV, amb la col·laboració d'orientació; orientació registra les NESE en l'informe sociopsicopedagògic.</p>
+<p>Requereix avaluació sociopsicopedagògica, entre altres, l'<b>enriquiment curricular per a l'alumnat amb altes capacitats</b> (nivell III), i totes les mesures de nivell IV (Ordre 20/2019, art. 5.3, en la redacció de l'Ordre 10/2023). Per això no apareixen ací.</p>
+<p><b>Famílies.</b> Les famílies han de rebre informació contínua i accessible sobre les mesures, i la seua opinió, i sempre que siga possible la de l'alumne/a, s'ha d'escoltar en la presa de decisions (Ordre 20/2019, art. 10.4 i 10.5).</p>
+<p><b>Educació Infantil.</b> Les mesures de nivell II i III s'apliquen en totes les etapes (Ordre 20/2019, arts. 14.3 i 15.1; Decret 100/2022, art. 21). Per a l'alumnat d'Infantil amb dificultats manifestes d'aprenentatge s'apliquen programes d'estimulació cognitiva i del llenguatge i mesures de nivell II i III; davant de dificultats de llenguatge i comunicació es prioritzen dins de l'aula ordinària, amb l'assessorament d'AL o PT (instruccions 2026-2027, apartat 6.1.5.6, punts 10 i 11). La permanència d'un any més no existeix en Infantil: la pròrroga en el segon cicle és una mesura de nivell IV per a alumnat amb NEE (Ordre 20/2019, art. 33).</p>
+<p class="nota">Resum orientatiu. Consulta sempre el text vigent en el DOGV.</p>`
 };
 
 </script>
@@ -1037,8 +1057,8 @@ window.TEXTOS = Object.assign(window.TEXTOS || {}, {
     x: ["Aplicar el Diseño Universal para el Aprendizaje presentando la información por varios canales (oral, escrito, visual, manipulativo, audiovisual) para que nadie quede fuera por la forma de acceso.",
         "Aplicar el Disseny Universal per a l'Aprenentatge presentant la informació per diversos canals (oral, escrit, visual, manipulatiu, audiovisual) perquè ningú quede fora per la forma d'accés."]},
   "II.12": {va: "Ús de formats digitals, apps,...",
-    x: ["Incorporar recursos digitales (libros digitales, aplicaciones, lectores de texto, presentaciones interactivas) que facilitan el acceso, la práctica autónoma y la expresión de lo aprendido.",
-        "Incorporar recursos digitals (llibres digitals, aplicacions, lectors de text, presentacions interactives) que faciliten l'accés, la pràctica autònoma i l'expressió del que s'ha aprés."]},
+    x: ["Incorporar recursos digitales (libros digitales, aplicaciones, lectores de texto, presentaciones interactivas) que facilitan el acceso, la práctica autónoma y la expresión de lo aprendido. En Primaria, respetando los límites del Decreto 96/2026 (DA 6.ª): los dispositivos no sustituyen al libro y se usan como máximo el 5 %, el 15 % y el 25 % del tiempo lectivo semanal en 1.er, 2.º y 3.er ciclo; el uso individual por accesibilidad debe constar en el informe sociopsicopedagógico.",
+        "Incorporar recursos digitals (llibres digitals, aplicacions, lectors de text, presentacions interactives) que faciliten l'accés, la pràctica autònoma i l'expressió del que s'ha aprés. En Primària, respectant els límits del Decret 96/2026 (DA 6a): els dispositius no substitueixen el llibre i s'usen com a màxim el 5 %, el 15 % i el 25 % del temps lectiu setmanal en 1r, 2n i 3r cicle; l'ús individual per accessibilitat ha de constar en l'informe sociopsicopedagògic."]},
   "II.13": {va: "Control de l'assistència",
     x: ["Registrar de forma sistemática la asistencia y la puntualidad del grupo para detectar pronto las ausencias reiteradas y comunicarlas a la familia y al equipo directivo.",
         "Registrar de manera sistemàtica l'assistència i la puntualitat del grup per a detectar prompte les absències reiterades i comunicar-les a la família i a l'equip directiu."]},
@@ -1096,9 +1116,9 @@ window.TEXTOS = Object.assign(window.TEXTOS || {}, {
   "II.32": {va: "Diferents estratègies d'avaluació: rúbriques, escales, graelles, autoavaluació, coavaluació, treball en grup, diaris, portafolis,...",
     x: ["Usar instrumentos variados que permitan a cada alumno/a demostrar lo aprendido de distintas formas y conocer de antemano qué se espera de su trabajo.",
         "Usar instruments variats que permeten a cada alumne/a demostrar el que ha aprés de diferents maneres i conéixer per endavant què s'espera del seu treball."]},
-  "II.33": {va: "Organització per àmbits",
-    x: ["Agrupar varias materias en ámbitos (por ejemplo, sociolingüístico y científico-matemático) impartidos por menos docentes, lo que favorece un enfoque globalizado y un seguimiento más cercano.",
-        "Agrupar diverses matèries en àmbits (per exemple, sociolingüístic i cientificomatemàtic) impartits per menys docents, cosa que afavoreix un enfocament globalitzat i un seguiment més pròxim."]},
+  "II.33": {va: "Organització per àmbits", et: ["ESO"],
+    x: ["Agrupar varias materias en ámbitos (por ejemplo, sociolingüístico y científico-matemático) impartidos por menos docentes, lo que favorece un enfoque globalizado y un seguimiento más cercano. Nota: la plantilla de ITACA la sitúa en el nivel II, pero el Decreto 104/2018 (art. 14.1.c) la incluye en el tercer nivel y solo en la ESO.",
+        "Agrupar diverses matèries en àmbits (per exemple, sociolingüístic i cientificomatemàtic) impartits per menys docents, cosa que afavoreix un enfocament globalitzat i un seguiment més pròxim. Nota: la plantilla d'ITACA la situa en el nivell II, però el Decret 104/2018 (art. 14.1.c) la inclou en el tercer nivell i només en l'ESO."]},
   "II.34": {va: "Altres:"},
 
   /* ---------- MEDIDAS DE PARTICIPACIÓN ---------- */
@@ -1297,8 +1317,8 @@ window.TEXTOS = Object.assign(window.TEXTOS || {}, {
     x: ["Acompañamiento cercano de un adulto de referencia en momentos o situaciones críticas (entradas, cambios, patio, conflictos) para garantizar su participación y su bienestar.",
         "Acompanyament pròxim d'un adult de referència en moments o situacions crítiques (entrades, canvis, pati, conflictes) per a garantir la seua participació i el seu benestar."]},
   "III.54": {va: "Protocol d'acollida amb alumnat nouvingut i desplaçat",
-    x: ["Actuaciones para recibir al alumnado que se incorpora tarde, viene de otro país o está desplazado: entrevista con la familia, evaluación inicial, compañero/a guía y plan de acogida.",
-        "Actuacions per a rebre l'alumnat que s'incorpora tard, ve d'un altre país o està desplaçat: entrevista amb la família, avaluació inicial, company/a guia i pla d'acollida."]},
+    x: ["Actuaciones para recibir al alumnado que se incorpora tarde, viene de otro país o está desplazado: entrevista con la familia, evaluación inicial, compañero/a guía y plan de acogida. Si su desarrollo competencial es inferior en dos o más cursos, puede escolarizarse de forma transitoria en un curso inferior (Orden 20/2019, art. 31, nivel III): lo decide el equipo docente con el asesoramiento de orientación, tras el trámite de audiencia a la familia, y requiere un plan específico de refuerzo. En esta lista se registra como «Otros».",
+        "Actuacions per a rebre l'alumnat que s'incorpora tard, ve d'un altre país o està desplaçat: entrevista amb la família, avaluació inicial, company/a guia i pla d'acollida. Si el seu desenvolupament competencial és inferior en dos o més cursos, pot escolaritzar-se de manera transitòria en un curs inferior (Ordre 20/2019, art. 31, nivell III): ho decideix l'equip docent amb l'assessorament d'orientació, després del tràmit d'audiència a la família, i requereix un pla específic de reforç. En aquesta llista es registra com a «Altres»."]},
   "III.55": {va: "Accions per als implicats en situacions d'assetjament",
     x: ["Actuaciones de protección, apoyo y reparación con la víctima e intervención educativa con quien agrede y con los observadores, según el protocolo de acoso escolar.",
         "Actuacions de protecció, suport i reparació amb la víctima i intervenció educativa amb qui agredeix i amb els observadors, segons el protocol d'assetjament escolar."]},
@@ -1314,9 +1334,9 @@ window.TEXTOS = Object.assign(window.TEXTOS || {}, {
   "III.59": {va: "Altres (especificar)"},
 
   /* ================= MEDIDAS DE FLEXIBILIZACIÓN ================= */
-  "III.61": {va: "Permanència d'un any més en el mateix curs",
-    x: ["Medida excepcional que se adopta tras haber agotado otras medidas y que debe ir acompañada de un plan específico de refuerzo para que el año adicional sea realmente útil.",
-        "Mesura excepcional que s'adopta després d'haver esgotat altres mesures i que ha d'anar acompanyada d'un pla específic de reforç perquè l'any addicional siga realment útil."]},
+  "III.61": {va: "Permanència d'un any més en el mateix curs", et: ["PRI", "ESO", "BACH"],
+    x: ["Medida excepcional de nivel III para la enseñanza obligatoria y el Bachillerato (Orden 20/2019, art. 30). La decide el equipo docente de forma colegiada, en previsión del curso siguiente y antes de la publicación de las vacantes (art. 30.4), y exige un plan específico de refuerzo (arts. 30.5 y 15.5). En Primaria solo puede aplicarse una vez en la etapa (art. 30.2). En Educación Infantil no existe: la prórroga de permanencia en el segundo ciclo es una medida de nivel IV para alumnado con NEE, con informe sociopsicopedagógico (art. 33), y no se registra aquí.",
+        "Mesura excepcional de nivell III per a l'ensenyament obligatori i el Batxillerat (Ordre 20/2019, art. 30). La decideix l'equip docent de manera col·legiada, en previsió del curs següent i abans de la publicació de les vacants (art. 30.4), i exigeix un pla específic de reforç (arts. 30.5 i 15.5). En Primària només es pot aplicar una vegada en l'etapa (art. 30.2). En Educació Infantil no existeix: la pròrroga de permanència en el segon cicle és una mesura de nivell IV per a alumnat amb NEE, amb informe sociopsicopedagògic (art. 33), i no es registra ací."]},
 
   /* ================= MEDIDAS DE APRENDIZAJE ================= */
   "III.63": {va: "Adequació personalitzada de les SA de la programació comuna",
@@ -1436,7 +1456,7 @@ window.TEXTOS = Object.assign(window.TEXTOS || {}, {
   "III.104": {va: "Actuacions específiques en situació d'absentisme",
     x: ["Actuaciones individualizadas cuando el alumno/a falta de forma reiterada: entrevistas con la familia, compromisos y derivación a la comisión municipal de absentismo.",
         "Actuacions individualitzades quan l'alumne/a falta de manera reiterada: entrevistes amb la família, compromisos i derivació a la comissió municipal d'absentisme."]},
-  "III.105": {va: "Actuacions d'orientació per a prevenir l'abandonament sense titulació",
+  "III.105": {va: "Actuacions d'orientació per a prevenir l'abandonament sense titulació", et: ["ESO", "BACH", "FP"],
     x: ["Orientación académica y profesional personalizada para el alumnado en riesgo de abandonar sin titular: programas específicos, itinerarios alternativos, conexión con la FP.",
         "Orientació acadèmica i professional personalitzada per a l'alumnat en risc d'abandonar sense titular: programes específics, itineraris alternatius, connexió amb l'FP."]}
 });
@@ -1730,6 +1750,37 @@ window.EJEMPLOS = Object.assign(window.EJEMPLOS || {}, {
 
 </script>
 <script>
+/* Ejemplos de aplicación propios de EDUCACIÓN INFANTIL: [castellano, valenciano].
+   Se muestran en lugar del ejemplo general cuando el curso indicado es de Infantil.
+   Referentes: Decreto 100/2022 (arts. 14, 21, 24-26) e instrucciones 2026-27 para
+   Infantil y Primaria (Res. 15/07/2026, DOGV 10407), apartado 6.1.5.6, puntos 10 y 11. */
+window.EJEMPLOS_INF = {
+  "II.10": ["El aula se organiza en rincones (juego simbólico, construcciones, biblioteca, lógico-matemático, plástica) con propuestas abiertas de distinta dificultad; los niños y niñas eligen y rotan con un panel visual con sus fotos, y la maestra observa y documenta qué hace cada uno.",
+            "L'aula s'organitza en racons (joc simbòlic, construccions, biblioteca, lògic-matemàtic, plàstica) amb propostes obertes de diferent dificultat; els xiquets i les xiquetes trien i roten amb un panell visual amb les seues fotos, i la mestra observa i documenta què fa cadascun."],
+  "II.11": ["Las rutinas, las consignas y los cuentos se presentan a la vez de forma oral, con imágenes o pictogramas, con gestos y con objetos reales, y se aceptan respuestas por señalamiento, gesto, dibujo o palabra.",
+            "Les rutines, les consignes i els contes es presenten alhora de manera oral, amb imatges o pictogrames, amb gestos i amb objectes reals, i s'accepten respostes per assenyalament, gest, dibuix o paraula."],
+  "II.25": ["Programa de estimulación cognitiva y del lenguaje con todo el grupo (instrucciones 2026-27, apdo. 6.1.5.6.10): sesiones breves y diarias en la asamblea y en los rincones con juegos de atención, memoria, discriminación auditiva, conciencia fonológica oral, vocabulario y estructuración de frases, con el asesoramiento de AL o PT y registro de observación trimestral.",
+            "Programa d'estimulació cognitiva i del llenguatge amb tot el grup (instruccions 2026-27, apt. 6.1.5.6.10): sessions breus i diàries en l'assemblea i en els racons amb jocs d'atenció, memòria, discriminació auditiva, consciència fonològica oral, vocabulari i estructuració de frases, amb l'assessorament d'AL o PT i registre d'observació trimestral."],
+  "II.32": ["La evaluación se basa en la observación sistemática y en la documentación pedagógica (fotos, producciones, transcripciones de lo que dicen), recogidas en un registro sencillo por situación de aprendizaje y compartidas con las familias (Decreto 100/2022, art. 26).",
+            "L'avaluació es basa en l'observació sistemàtica i en la documentació pedagògica (fotos, produccions, transcripcions del que diuen), recollides en un registre senzill per situació d'aprenentatge i compartides amb les famílies (Decret 100/2022, art. 26)."],
+  "II.42": ["En la asamblea diaria se repasan con pictogramas la fecha, el tiempo y las rutinas del día, cada niño o niña tiene un turno para contar algo y se anticipan los cambios (salidas, fiestas, sustituciones).",
+            "En l'assemblea diària es repassen amb pictogrames la data, el temps i les rutines del dia, cada xiquet o xiqueta té un torn per a contar alguna cosa i s'anticipen els canvis (eixides, festes, substitucions)."],
+  "III.22": ["El niño o la niña tiene una agenda visual con fotos o pictogramas de las rutinas del día; se le anticipan los cambios con apoyo visual y las consignas se le dan de una en una, cerca y con gesto.",
+             "El xiquet o la xiqueta té una agenda visual amb fotos o pictogrames de les rutines del dia; se li anticipen els canvis amb suport visual i les consignes se li donen d'una en una, a prop i amb gest."],
+  "III.23": ["Los materiales de los rincones y de las propuestas del grupo se le adaptan (piezas más grandes, mangos engrosados, contraste de color, imágenes reales en lugar de dibujos) para que pueda usarlos con el resto.",
+             "Els materials dels racons i de les propostes del grup se li adapten (peces més grans, mànecs engruixits, contrast de color, imatges reals en lloc de dibuixos) perquè els puga usar amb la resta."],
+  "III.67": ["Dispone de material manipulativo y visual de apoyo (objetos reales, tarjetas de vocabulario, secuencias de imágenes) para participar en la misma propuesta que su grupo.",
+             "Disposa de material manipulatiu i visual de suport (objectes reals, targetes de vocabulari, seqüències d'imatges) per a participar en la mateixa proposta que el seu grup."],
+  "II.47": ["«Otros: periodo de acogida flexible y escalonado al inicio del curso, con entrevista previa con cada familia y horarios progresivos» (Decreto 100/2022, arts. 14 y 30).",
+            "«Altres: període d'acollida flexible i escalonat a l'inici del curs, amb entrevista prèvia amb cada família i horaris progressius» (Decret 100/2022, arts. 14 i 30)."],
+  "III.59": ["«Otros: plan de transición a Primaria: visitas al aula de 1.º, coordinación entre la tutora de 5 años y la de 1.º, y traspaso de las medidas que funcionan» (Decreto 100/2022, art. 22; Orden 20/2019, art. 39).",
+             "«Altres: pla de transició a Primària: visites a l'aula de 1r, coordinació entre la tutora de 5 anys i la de 1r, i traspàs de les mesures que funcionen» (Decret 100/2022, art. 22; Ordre 20/2019, art. 39)."],
+  "III.101": ["Se acuerda con la familia un plan de autonomía (control de esfínteres, comida, vestido) con los mismos pasos en casa y en la escuela, apoyos visuales en el aseo y el comedor y un registro sencillo de logros compartido.",
+              "S'acorda amb la família un pla d'autonomia (control d'esfínters, menjar, vestit) amb els mateixos passos a casa i a l'escola, suports visuals en el lavabo i el menjador i un registre senzill de progressos compartit."]
+};
+
+</script>
+<script>
 /* Perfiles de alumnado y medidas sugeridas.
    Basado en una guía de medidas de nivel II y III por perfiles elaborada por un
    departamento de orientación (ITACA 3, curso 2020-21), adaptada a la lista actual
@@ -1741,6 +1792,20 @@ window.EJEMPLOS = Object.assign(window.EJEMPLOS || {}, {
   const II = (...r) => r.map(n => "II." + n);
   const III = (...r) => r.map(n => "III." + n);
   window.PERFILES = [
+    /* Perfiles de Educación Infantil: propuesta propia (a: 1), solo visibles si el curso es de Infantil.
+       Referente: instrucciones 2026-27, apdo. 6.1.5.6, puntos 10 y 11. */
+    {id: "inf_lenguaje", g: "inf", a: 1, et: ["INF"], es: "Infantil: dificultades del lenguaje y la comunicación", va: "Infantil: dificultats del llenguatge i la comunicació",
+      m: [...II(10, 11, 23, 25, 42, 45), ...III(22, 65, 66, 67, 74, 49, 51)],
+      v: III(18, 41, 42, 53)},
+    {id: "inf_madurativo", g: "inf", a: 1, et: ["INF"], es: "Infantil: posible retraso madurativo o del desarrollo", va: "Infantil: possible retard maduratiu o del desenvolupament",
+      m: [...II(10, 11, 17, 22, 25, 41), ...III(20, 21, 22, 65, 66, 67, 74, 49, 51)],
+      v: III(41, 42, 101, 52, 53)},
+    {id: "inf_autonomia", g: "inf", a: 1, et: ["INF"], es: "Infantil: autonomía personal y hábitos (esfínteres, comida, vestido)", va: "Infantil: autonomia personal i hàbits (esfínters, menjar, vestit)",
+      m: [...II(10, 41, 50), ...III(11, 20, 22, 101, 49, 51)],
+      v: III(41, 42, 53)},
+    {id: "inf_regulacion", g: "inf", a: 1, et: ["INF"], es: "Infantil: regulación emocional y de la conducta", va: "Infantil: regulació emocional i de la conducta",
+      m: [...II(10, 36, 41, 42, 44, 46), ...III(20, 22, 49, 51, 52, 53)],
+      v: III(42, 43, 65, 66)},
     {id: "minorias", g: "soc", es: "Culturas y comunidades minoritarias", va: "Cultures i comunitats minoritàries",
       m: [...II(9, 11, 13, 14, 17, 36, 44, 46, 51), ...III(22, 23, 38, 40, 65, 66, 67, 49, 50, 53, 99)],
       v: III(26, 29, 46, 73, 74, 75, 77, 78, 51, 52, 101, 105)},
@@ -1756,7 +1821,7 @@ window.EJEMPLOS = Object.assign(window.EJEMPLOS || {}, {
     {id: "absent", g: "soc", es: "Absentismo o abandonos reiterados", va: "Absentisme o abandonaments reiterats",
       m: [...II(9, 13, 14, 17, 18, 25, 36, 44, 46, 49), ...III(38, 65, 66, 68, 49, 51, 53, 104)],
       v: III(40, 45, 46, 69, 71, 73, 74, 75, 76, 78, 61, 50, 52, 99, 101, 102, 105)},
-    {id: "abandono", g: "soc", es: "Riesgo de abandono sin titulación", va: "Risc d'abandonament sense titulació",
+    {id: "abandono", g: "soc", et: ["ESO", "BACH", "FP", "FPA"], es: "Riesgo de abandono sin titulación", va: "Risc d'abandonament sense titulació",
       m: [...II(13, 17, 18, 25, 36, 44, 46), ...III(65, 66, 68, 74, 75, 78, 49, 51, 53, 105)],
       v: III(26, 38, 40, 47, 71, 73, 76, 77, 50, 104)},
     {id: "acogida", g: "prot", es: "En acogimiento (centro de protección o familia acogedora)", va: "En acolliment (centre de protecció o família acollidora)",
@@ -1774,7 +1839,7 @@ window.EJEMPLOS = Object.assign(window.EJEMPLOS || {}, {
     {id: "cronica", g: "salud", es: "Enfermedad crónica (largos periodos en casa u hospital)", va: "Malaltia crònica (llargs períodes a casa o a l'hospital)",
       m: [...II(11, 12, 13, 17), ...III(34, 41, 65, 66, 67, 68, 49, 53)],
       v: [...II(14), ...III(33, 36, 43, 76, 78, 80, 61, 51, 52)]},
-    {id: "repetidor", g: "apr", es: "Alumnado repetidor", va: "Alumnat repetidor",
+    {id: "repetidor", g: "apr", et: ["PRI", "ESO", "BACH", "FP", "FPA"], es: "Alumnado repetidor", va: "Alumnat repetidor",
       m: [...II(9, 11, 13, 17, 22, 25, 31), ...III(65, 66, 68, 74, 75, 78, 49, 51, 53)],
       v: III(61, 73, 76, 77, 50, 105)},
     {id: "motivado", g: "apr", es: "Altamente motivado/a (sin altas capacidades)", va: "Altament motivat/da (sense altes capacitats)",
@@ -1810,14 +1875,15 @@ window.EJEMPLOS = Object.assign(window.EJEMPLOS || {}, {
     {id: "df_int", g: "df", es: "Diversidad funcional intelectual", va: "Diversitat funcional intel·lectual",
       m: [...II(11, 17, 22, 39, 44), ...III(20, 21, 22, 23, 24, 64, 65, 66, 67, 68, 69, 74, 75, 49, 50, 53)],
       v: III(26, 32, 41, 42, 43, 46, 52, 101, 61, 105)},
-    {id: "deporte", g: "otros", a: 1, es: "Deportista de alto nivel o élite", va: "Esportista d'alt nivell o elit",
+    {id: "deporte", g: "otros", a: 1, et: ["ESO", "BACH", "FP"], es: "Deportista de alto nivel o élite", va: "Esportista d'alt nivell o elit",
       m: III(85, 86, 87, 88, 49),
       v: III(68, 89, 90)},
-    {id: "conserv", g: "otros", a: 1, es: "Enseñanzas profesionales de Música o Danza", va: "Ensenyaments professionals de Música o Dansa",
+    {id: "conserv", g: "otros", a: 1, et: ["ESO", "BACH"], es: "Enseñanzas profesionales de Música o Danza", va: "Ensenyaments professionals de Música o Dansa",
       m: III(92, 49),
       v: III(93, 94)}
   ];
   window.PERFIL_GRUPOS = {
+    inf: {es: "Educación Infantil", va: "Educació Infantil"},
     neae: {es: "Necesidades específicas de apoyo educativo", va: "Necessitats específiques de suport educatiu"},
     df: {es: "Diversidad funcional", va: "Diversitat funcional"},
     apr: {es: "Rendimiento y trayectoria escolar", va: "Rendiment i trajectòria escolar"},
@@ -1857,6 +1923,30 @@ window.CALENDARIO = {
   }
 };
 
+</script>
+<script>
+/* Responsables y barrera de cada medida: se añaden al final de la descripción en el
+   Excel y en el PDF (la plantilla de ITACA no tiene columnas propias) y se separan
+   de nuevo al abrir el Excel. Las etiquetas son iguales en castellano y valenciano. */
+window.DESCX = {
+  componer(s) {
+    const l = [String(s.desc || "").trim()];
+    if (String(s.resp || "").trim()) l.push("Responsables: " + s.resp.trim());
+    if (String(s.barrera || "").trim()) l.push("Barrera que aborda: " + s.barrera.trim());
+    return l.filter(Boolean).join("\n");
+  },
+  separar(txt) {
+    let resp = "", barrera = "";
+    const desc = String(txt || "").split(/\r?\n/).filter(x => {
+      let m = x.match(/^Responsables:\s*(.*)$/);
+      if (m) { resp = m[1].trim(); return false; }
+      m = x.match(/^Barrera que aborda:\s*(.*)$/);
+      if (m) { barrera = m[1].trim(); return false; }
+      return true;
+    }).join("\n").trim();
+    return {desc, resp, barrera};
+  }
+};
 </script>
 <script>
 /* Exportación e importación del Excel.
@@ -2000,7 +2090,7 @@ window.XLSXIO = (function () {
           h.texto("E" + r, "Sí");
           h.numero("F" + r, s.fi ? isoASerie(s.fi) : "");
           h.numero("G" + r, s.ff ? isoASerie(s.ff) : "");
-          h.texto("H" + r, s.desc);
+          h.texto("H" + r, window.DESCX.componer(s));
           h.texto("I" + r, s.val ? VAL[s.val] : "");
           h.texto("J" + r, s.res);
           aplicadas[niv].push(n);
@@ -2043,7 +2133,7 @@ window.XLSXIO = (function () {
       rs.cache("D" + r, n.nivel === "II" ? tc.c : tc.c + (tc.d ? " › " + tc.d : ""));
       rs.cache("E" + r, s.fi ? isoASerie(s.fi) : "");
       rs.cache("F" + r, s.ff ? isoASerie(s.ff) : "");
-      rs.cache("G" + r, s.desc || "");
+      rs.cache("G" + r, window.DESCX.componer(s));
       rs.cache("H" + r, s.val ? VAL[s.val] : "");
       rs.cache("I" + r, s.res || "");
       rs.cache("L" + r, n.r);
@@ -2160,7 +2250,8 @@ window.XLSXIO = (function () {
           if (m) otros = m[2].trim();
         }
         const fi = fecha(h["F" + r]), ff = fecha(h["G" + r]);
-        estado.sel[n.id] = {fi, ff, desc: txt(h["H" + r]), val: valor(h["I" + r]), res: txt(h["J" + r]), otros, src: {fi: null, ff: null},
+        const dx = window.DESCX.separar(txt(h["H" + r]));
+        estado.sel[n.id] = {fi, ff, desc: dx.desc, resp: dx.resp, barrera: dx.barrera, val: valor(h["I" + r]), res: txt(h["J" + r]), otros, src: {fi: null, ff: null},
           // Aplicada con fecha de inicio y sin fecha de fin: se conserva así al reabrir.
           sinFin: !!fi && !ff};
         if (fi && !estado.ultima.fi) estado.ultima.fi = fi;
@@ -2218,7 +2309,10 @@ window.PDFGEN = (function () {
       body: [
         [lat(va ? "Alumne/a" : "Alumno/a"), {content: lat(a.nombre), colSpan: 5}],
         [lat(L.fCurso), lat(a.curso), lat(L.fGrupo), lat(a.grupo), lat(L.fCursoEsc), lat(a.cursoEsc)],
-        [lat(L.fTutor), {content: lat(a.tutor), colSpan: 5}]
+        [lat(L.fTutor), {content: lat(a.tutor), colSpan: 5}],
+        ...(a.famFecha ? [[lat(L.fFamFecha), {content: fmt(a.famFecha), colSpan: 5}]] : []),
+        ...(String(a.famOpinion || "").trim() ? [[lat(L.fFamOp), {content: lat(a.famOpinion.trim()), colSpan: 5}]] : []),
+        ...(String(a.alumOpinion || "").trim() ? [[lat(L.fAlumOp), {content: lat(a.alumOpinion.trim()), colSpan: 5}]] : [])
       ]
     });
 
@@ -2251,7 +2345,7 @@ window.PDFGEN = (function () {
           const padre = n.padres.length ? n.padres[n.padres.length - 1] : null;
           const medida = padre ? `${etq(padre)} > ${nombre}` : (n.nivel === "III" && n.num && n.num !== "—" ? `${n.num}. ${nombre}` : nombre);
           const fin = s.sinFin ? {content: lat(T.sinFin), styles: {fontStyle: "italic", textColor: GRIS}} : fmt(s.ff);
-          body.push([lat(medida), fmt(s.fi), fin, lat(s.desc), lat(s.val ? VAL[s.val] : ""), lat(s.res)]);
+          body.push([lat(medida), fmt(s.fi), fin, lat(window.DESCX.componer(s)), lat(s.val ? VAL[s.val] : ""), lat(s.res)]);
         }
       }
       if (!body.length) continue;
@@ -2345,12 +2439,12 @@ window.PDFGEN = (function () {
     return d.getMonth() >= 7 ? `${y}-${y + 1}` : `${y - 1}-${y}`;
   }
   function estadoVacio() {
-    return {v: 1, alumno: {nombre: "", curso: "", grupo: "", cursoEsc: cursoEscolarActual(), tutor: ""},
+    return {v: 1, alumno: {nombre: "", curso: "", grupo: "", cursoEsc: cursoEscolarActual(), tutor: "", famFecha: "", famOpinion: "", alumOpinion: ""},
       perfiles: [], sel: {}, ultima: {fi: "", ff: "", src: {fi: null, ff: null}}, paso: 0};
   }
   let S = estadoVacio();
   const P = {lang: null, centro: ""};
-  const UI = {q: "", filtro: "todas", papelera: {}};
+  const UI = {q: "", filtro: "todas", papelera: {}, etapaPerf: undefined};
   let SUG = {m: new Map(), v: new Map()};
 
   const tieneDatos = s => !!(s.alumno.nombre || Object.keys(s.sel).length || s.perfiles.length);
@@ -2375,6 +2469,12 @@ window.PDFGEN = (function () {
     return null;
   }
   const etapaActual = () => etapaDe(S.alumno.curso);
+  /* Ejemplo de la medida: el de Infantil si el curso es de Infantil y existe. */
+  const ejem = n => (etapaActual() === "INF" && (window.EJEMPLOS_INF || {})[n.id]) || n.e;
+  /* Perfil o medida aplicable a la etapa actual (sin etapa conocida, todo vale). */
+  const enEtapa = (lista, et) => !lista || !et || lista.includes(et);
+  /* Los perfiles de Infantil solo se muestran si el curso es de Infantil. */
+  const perfilVisible = (p, et) => p.g === "inf" ? et === "INF" : enEtapa(p.et, et);
 
   /* ---------- Persistencia (solo en este navegador) ---------- */
   let tGuardar = null;
@@ -2398,7 +2498,7 @@ window.PDFGEN = (function () {
     const sel = {};
     for (const [id, v] of Object.entries(s.sel || {})) {
       if (!M.byId[id] || M.byId[id].tipo !== "item") continue;
-      sel[id] = Object.assign({fi: "", ff: "", desc: "", val: "", res: "", otros: ""}, v);
+      sel[id] = Object.assign({fi: "", ff: "", desc: "", val: "", res: "", otros: "", resp: "", barrera: ""}, v);
       sel[id].src = Object.assign({fi: null, ff: null}, v.src || {});
       sel[id].sinFin = !!sel[id].sinFin;
       if (sel[id].sinFin) sel[id].ff = "";
@@ -2420,10 +2520,11 @@ window.PDFGEN = (function () {
   /* ---------- Sugerencias por perfil ---------- */
   function calcSug() {
     const m = new Map(), v = new Map();
-    const add = (map, id, p) => { if (!M.byId[id]) return; if (!map.has(id)) map.set(id, []); map.get(id).push(p); };
+    const add = (map, id, p) => { if (!M.byId[id] || !enEtapa(M.byId[id].et, etapaActual())) return; if (!map.has(id)) map.set(id, []); map.get(id).push(p); };
+    const et = etapaActual();
     for (const pid of S.perfiles) {
       const p = window.PERFILES.find(x => x.id === pid);
-      if (!p) continue;
+      if (!p || !perfilVisible(p, et)) continue;
       p.m.forEach(id => add(m, id, p));
       p.v.forEach(id => add(v, id, p));
     }
@@ -2435,7 +2536,7 @@ window.PDFGEN = (function () {
   function seleccionar(id, on) {
     if (on) {
       if (S.sel[id]) return;
-      S.sel[id] = UI.papelera[id] || {fi: S.ultima.fi, ff: S.ultima.ff, desc: "", val: "", res: "", otros: "", sinFin: false,
+      S.sel[id] = UI.papelera[id] || {fi: S.ultima.fi, ff: S.ultima.ff, desc: "", val: "", res: "", otros: "", resp: "", barrera: "", sinFin: false,
         src: {fi: S.ultima.fi ? S.ultima.src.fi : null, ff: S.ultima.ff ? S.ultima.src.ff : null}};
       delete UI.papelera[id];
     } else if (S.sel[id]) {
@@ -2488,13 +2589,13 @@ window.PDFGEN = (function () {
   /* ---------- Paso 1: alumno/a y perfiles ---------- */
   function renderAlumno() {
     const a = S.alumno, et = etapaActual();
-    const grupos = Object.keys(window.PERFIL_GRUPOS);
     vista.innerHTML = `
       <h1>${esc(t("alumnoH"))}</h1>
       <p class="lead">${esc(t("alumnoLead"))}</p>
       <div class="card grid g2">
         <label class="f" style="grid-column:1/-1">${esc(t("fNombre"))}
-          <input type="text" data-a="nombre" value="${esc(a.nombre)}" autocomplete="off"></label>
+          <input type="text" data-a="nombre" value="${esc(a.nombre)}" autocomplete="off">
+          <span class="hint">${esc(t("fNombreHint"))}</span></label>
         <label class="f">${esc(t("fCurso"))}
           <input type="text" data-a="curso" list="dlCursos" value="${esc(a.curso)}" placeholder="${esc(t("phCurso"))}" autocomplete="off">
           <span class="hint etapa" id="etapa">${et ? esc(t("etapa") + ": " + t("etapas")[et]) : ""}</span></label>
@@ -2508,20 +2609,33 @@ window.PDFGEN = (function () {
           <input type="text" data-a="centro" value="${esc(P.centro)}" autocomplete="organization">
           <span class="hint">${esc(t("fCentroHint"))}</span></label>
       </div>
+      <section class="card grid g2" style="margin-top:16px" aria-labelledby="hFam">
+        <h2 id="hFam" style="grid-column:1/-1;margin:0">${esc(t("famH"))}</h2>
+        <p class="hint" style="grid-column:1/-1;margin:0">${esc(t("famLead"))}</p>
+        <label class="f">${esc(t("fFamFecha"))}<input type="date" data-a="famFecha" value="${esc(a.famFecha || "")}" min="2000-01-01" max="2100-12-31"></label>
+        <span></span>
+        <label class="f">${esc(t("fFamOp"))}<textarea data-a="famOpinion" rows="2">${esc(a.famOpinion || "")}</textarea></label>
+        <label class="f">${esc(t("fAlumOp"))}<textarea data-a="alumOpinion" rows="2">${esc(a.alumOpinion || "")}</textarea></label>
+      </section>
       <datalist id="dlCursos">${window.CURSOS[P.lang].map(c => `<option value="${esc(c)}">`).join("")}</datalist>
       <section class="card" style="margin-top:16px" aria-labelledby="hPerf">
         <h2 id="hPerf">${esc(t("perfilesH"))} <span class="chip">${esc(t("opcional"))}</span></h2>
         <p class="hint">${esc(t("perfilesLead"))}</p>
-        ${grupos.map(g => {
-          const ps = window.PERFILES.filter(p => p.g === g);
-          return `<div class="perf-grupo"><h3>${esc(window.PERFIL_GRUPOS[g][P.lang])}</h3><div class="perfiles">${ps.map(p => `
-            <button type="button" class="perfil" data-perfil="${p.id}" aria-pressed="${S.perfiles.includes(p.id)}"${p.a ? ` title="${esc(t("perfilPropio"))}"` : ""}>
-              ${esc(p[P.lang])}${p.a ? '<span class="ast" aria-hidden="true">*</span>' : ""}</button>`).join("")}</div></div>`;
-        }).join("")}
+        <div id="perfWrap">${htmlPerfiles(et)}</div>
         <div class="sugbar" id="sugbar" hidden></div>
         <p class="fuente">${esc(t("perfilesFuente"))} * ${esc(t("perfilPropio"))}.</p>
       </section>`;
     pintarSugbar();
+  }
+
+  function htmlPerfiles(et) {
+    return Object.keys(window.PERFIL_GRUPOS).map(g => {
+      const ps = window.PERFILES.filter(p => p.g === g && perfilVisible(p, et));
+      if (!ps.length) return "";
+      return `<div class="perf-grupo"><h3>${esc(window.PERFIL_GRUPOS[g][P.lang])}</h3><div class="perfiles">${ps.map(p => `
+            <button type="button" class="perfil" data-perfil="${p.id}" aria-pressed="${S.perfiles.includes(p.id)}"${p.a ? ` title="${esc(t("perfilPropio"))}"` : ""}>
+              ${esc(p[P.lang])}${p.a ? '<span class="ast" aria-hidden="true">*</span>' : ""}</button>`).join("")}</div></div>`;
+    }).join("");
   }
 
   function pintarSugbar() {
@@ -2657,7 +2771,7 @@ window.PDFGEN = (function () {
 
   function tarjeta(n) {
     const s = S.sel[n.id], id = n.id.replace(".", "_");
-    const ej = n.e && !s.desc ? `<button type="button" class="link" data-act="ejemplo">${esc(t("usarEjemplo"))}</button>` : "";
+    const ej = ejem(n) && !s.desc ? `<button type="button" class="link" data-act="ejemplo">${esc(t("usarEjemplo"))}</button>` : "";
     return `<article class="card medida" data-id="${n.id}">
       <header>
         <div class="tt">${n.padres.length ? `<div class="ctx">${esc(contexto(n))}</div>` : ""}<h3>${esc(etq(n))}</h3></div>
@@ -2676,7 +2790,9 @@ window.PDFGEN = (function () {
         <p class="hint warn full" data-w="fechas" hidden>${esc(t("wFechas"))}</p>
         <div class="full"><div class="desc-head"><label class="f" for="d_${id}">${esc(t("fDesc"))}</label>${ej}</div>
           <textarea id="d_${id}" data-f="desc" rows="3" placeholder="${esc(t("phDesc"))}">${esc(s.desc)}</textarea></div>
-        <label class="f full">${esc(t("fRes"))}<textarea data-f="res" rows="2" placeholder="${esc(t("phRes"))}">${esc(s.res)}</textarea></label>
+        <label class="f">${esc(t("fResp"))}<input type="text" data-f="resp" value="${esc(s.resp || "")}" placeholder="${esc(t("phResp"))}"></label>
+        <label class="f">${esc(t("fBarr"))}<input type="text" data-f="barrera" value="${esc(s.barrera || "")}" placeholder="${esc(t("phBarr"))}"></label>
+        <label class="f full">${esc(t("fRes"))}<textarea data-f="res" rows="2" placeholder="${esc(t(etapaActual() === "INF" ? "phResInf" : "phRes"))}">${esc(s.res)}</textarea></label>
       </div>
     </article>`;
   }
@@ -2803,6 +2919,11 @@ window.PDFGEN = (function () {
     if (sinFi) checks.push(["w", t("cFi", sinFi)]);
     const sinOtros = sel.filter(n => n.otros && !S.sel[n.id].otros.trim()).length;
     if (sinOtros) checks.push(["w", t("cOtros", sinOtros)]);
+    if (sel.length && !S.alumno.famFecha) checks.push(["w", t("cFam")]);
+    if (S.sel["III.61"]) {
+      if (etapaActual() === "INF") checks.push(["w", t("cPermInf")]);
+      else if (!sel.some(n => n.nivel === "III" && n.r >= 71 && n.r <= 80)) checks.push(["w", t("cPermPlan")]);
+    }
     if (!checks.length) checks.push(["ok", t("cOk")]);
     vista.innerHTML = `
       <h1>${esc(t("exportarH"))}</h1>
@@ -2870,7 +2991,8 @@ window.PDFGEN = (function () {
       cuerpo += `<h3>${esc(t("formaParte"))}</h3>` + n.padres.map(p => `<div class="ctxbox"><p><b>${esc((p.num ? p.num + " " : "") + etq(p))}</b></p>${p.x ? `<p>${esc(p.x[l])}</p>` : ""}</div>`).join("");
     }
     if (x) cuerpo += `<h3>${esc(t("qEs"))}</h3><p>${esc(x)}</p>`;
-    if (n.e) cuerpo += `<h3>${esc(t("ejemplo"))}</h3><div class="ejemplo"><p>${esc(n.e[l])}</p></div>`;
+    const e = ejem(n);
+    if (e) cuerpo += `<h3>${esc(t("ejemplo"))}</h3><div class="ejemplo"><p>${esc(e[l])}</p></div>`;
     if (n.tipo === "grupo") {
       const hijos = M.items.filter(i => i.padres.includes(n));
       if (hijos.length) cuerpo += `<ul>${hijos.map(h => `<li>${esc(etq(h))}</li>`).join("")}</ul>`;
@@ -2997,7 +3119,7 @@ window.PDFGEN = (function () {
       }
       case "ejemplo": {
         const n = M.byId[id], ta = $("[data-f=desc]", holder);
-        ta.value = n.e[L()];
+        ta.value = ejem(n)[L()];
         S.sel[id].desc = ta.value; guardar();
         a.remove(); ta.focus();
         return;
@@ -3024,6 +3146,11 @@ window.PDFGEN = (function () {
       if (el.dataset.a === "curso") {
         const et = etapaActual();
         $("#etapa").textContent = et ? t("etapa") + ": " + t("etapas")[et] : "";
+        if (et !== UI.etapaPerf) {
+          UI.etapaPerf = et;
+          $("#perfWrap").innerHTML = htmlPerfiles(et);
+          calcSug(); pintarSugbar();
+        }
       }
       return guardar();
     }
