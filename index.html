@@ -780,12 +780,10 @@ window.I18N = {
     alumnoH: "Datos del alumno/a",
     alumnoLead: "Aparecen en el Excel y en el PDF. Nada sale de este dispositivo: la app funciona sin conexión.",
     fNombre: "Nombre y apellidos, iniciales o NIA", fNombreHint: "Usa solo los datos necesarios (RGPD, art. 5.1.c): para un borrador bastan las iniciales o el NIA.",
-    famH: "Familia y alumno/a", famLead: "Las familias tienen que recibir información continua y accesible sobre las medidas, y se tiene que escuchar su opinión y, siempre que sea posible, la del alumno/a (Orden 20/2019, art. 10.4 y 10.5). Estos datos solo aparecen en el PDF: no se guardan en el Excel.",
-    fFamFecha: "Fecha en que se informó a la familia", fFamOp: "Opinión de la familia", fAlumOp: "Opinión del alumno/a",
     fResp: "Responsable(s)", phResp: "p. ej. tutora, equipo docente, PT, AL, orientación", fBarr: "Barrera que aborda", phBarr: "Barrera de acceso, aprendizaje o participación detectada (p. ej. resultado del DEBA)",
     lResp: "Responsables", lBarr: "Barrera que aborda",
     phResInf: "Evidencias de la observación y de la documentación pedagógica (Decreto 100/2022, art. 26)…",
-    cFam: "No consta la fecha en que se informó a la familia (Orden 20/2019, art. 10.4).", fCurso: "Curso", fGrupo: "Grupo", fCursoEsc: "Curso escolar", fTutor: "Tutor/a",
+    fCurso: "Curso", fGrupo: "Grupo", fCursoEsc: "Curso escolar", fTutor: "Tutor/a",
     fCentro: "Centro educativo", fCentroHint: "Opcional. Solo aparece en el PDF y se recuerda para el próximo alumno/a.",
     phCurso: "p. ej. 3º Primaria", elegirCurso: "— Elige el curso —", phGrupo: "p. ej. A",
     etapa: "Etapa detectada", etapas: {INF: "Infantil", PRI: "Primaria", ESO: "ESO", BACH: "Bachillerato", FP: "FP", FPA: "FPA"},
@@ -859,12 +857,10 @@ window.I18N = {
     alumnoH: "Dades de l'alumne/a",
     alumnoLead: "Apareixen en l'Excel i en el PDF. Res no ix d'aquest dispositiu: l'aplicació funciona sense connexió.",
     fNombre: "Nom i cognoms, inicials o NIA", fNombreHint: "Usa només les dades necessàries (RGPD, art. 5.1.c): per a un esborrany n'hi ha prou amb les inicials o el NIA.",
-    famH: "Família i alumne/a", famLead: "Les famílies han de rebre informació contínua i accessible sobre les mesures, i s'ha d'escoltar la seua opinió i, sempre que siga possible, la de l'alumne/a (Ordre 20/2019, art. 10.4 i 10.5). Aquestes dades només apareixen en el PDF: no es guarden en l'Excel.",
-    fFamFecha: "Data en què es va informar la família", fFamOp: "Opinió de la família", fAlumOp: "Opinió de l'alumne/a",
     fResp: "Responsable(s)", phResp: "p. ex. tutora, equip docent, PT, AL, orientació", fBarr: "Barrera que aborda", phBarr: "Barrera d'accés, aprenentatge o participació detectada (p. ex. resultat del DEBA)",
     lResp: "Responsables", lBarr: "Barrera que aborda",
     phResInf: "Evidències de l'observació i de la documentació pedagògica (Decret 100/2022, art. 26)…",
-    cFam: "No consta la data en què es va informar la família (Ordre 20/2019, art. 10.4).", fCurso: "Curs", fGrupo: "Grup", fCursoEsc: "Curs escolar", fTutor: "Tutor/a",
+    fCurso: "Curs", fGrupo: "Grup", fCursoEsc: "Curs escolar", fTutor: "Tutor/a",
     fCentro: "Centre educatiu", fCentroHint: "Opcional. Només apareix en el PDF i es recorda per al pròxim alumne/a.",
     phCurso: "p. ex. 3r Primària", elegirCurso: "— Tria el curs —", phGrupo: "p. ex. A",
     etapa: "Etapa detectada", etapas: {INF: "Infantil", PRI: "Primària", ESO: "ESO", BACH: "Batxillerat", FP: "FP", FPA: "FPA"},
@@ -2309,10 +2305,7 @@ window.PDFGEN = (function () {
       body: [
         [lat(va ? "Alumne/a" : "Alumno/a"), {content: lat(a.nombre), colSpan: 5}],
         [lat(L.fCurso), lat(a.curso), lat(L.fGrupo), lat(a.grupo), lat(L.fCursoEsc), lat(a.cursoEsc)],
-        [lat(L.fTutor), {content: lat(a.tutor), colSpan: 5}],
-        ...(a.famFecha ? [[lat(L.fFamFecha), {content: fmt(a.famFecha), colSpan: 5}]] : []),
-        ...(String(a.famOpinion || "").trim() ? [[lat(L.fFamOp), {content: lat(a.famOpinion.trim()), colSpan: 5}]] : []),
-        ...(String(a.alumOpinion || "").trim() ? [[lat(L.fAlumOp), {content: lat(a.alumOpinion.trim()), colSpan: 5}]] : [])
+        [lat(L.fTutor), {content: lat(a.tutor), colSpan: 5}]
       ]
     });
 
@@ -2439,7 +2432,7 @@ window.PDFGEN = (function () {
     return d.getMonth() >= 7 ? `${y}-${y + 1}` : `${y - 1}-${y}`;
   }
   function estadoVacio() {
-    return {v: 1, alumno: {nombre: "", curso: "", grupo: "", cursoEsc: cursoEscolarActual(), tutor: "", famFecha: "", famOpinion: "", alumOpinion: ""},
+    return {v: 1, alumno: {nombre: "", curso: "", grupo: "", cursoEsc: cursoEscolarActual(), tutor: ""},
       perfiles: [], sel: {}, ultima: {fi: "", ff: "", src: {fi: null, ff: null}}, paso: 0};
   }
   let S = estadoVacio();
@@ -2609,14 +2602,6 @@ window.PDFGEN = (function () {
           <input type="text" data-a="centro" value="${esc(P.centro)}" autocomplete="organization">
           <span class="hint">${esc(t("fCentroHint"))}</span></label>
       </div>
-      <section class="card grid g2" style="margin-top:16px" aria-labelledby="hFam">
-        <h2 id="hFam" style="grid-column:1/-1;margin:0">${esc(t("famH"))}</h2>
-        <p class="hint" style="grid-column:1/-1;margin:0">${esc(t("famLead"))}</p>
-        <label class="f">${esc(t("fFamFecha"))}<input type="date" data-a="famFecha" value="${esc(a.famFecha || "")}" min="2000-01-01" max="2100-12-31"></label>
-        <span></span>
-        <label class="f">${esc(t("fFamOp"))}<textarea data-a="famOpinion" rows="2">${esc(a.famOpinion || "")}</textarea></label>
-        <label class="f">${esc(t("fAlumOp"))}<textarea data-a="alumOpinion" rows="2">${esc(a.alumOpinion || "")}</textarea></label>
-      </section>
       <section class="card" style="margin-top:16px" aria-labelledby="hPerf">
         <h2 id="hPerf">${esc(t("perfilesH"))} <span class="chip">${esc(t("opcional"))}</span></h2>
         <p class="hint">${esc(t("perfilesLead"))}</p>
@@ -2928,7 +2913,6 @@ window.PDFGEN = (function () {
     if (sinFi) checks.push(["w", t("cFi", sinFi)]);
     const sinOtros = sel.filter(n => n.otros && !S.sel[n.id].otros.trim()).length;
     if (sinOtros) checks.push(["w", t("cOtros", sinOtros)]);
-    if (sel.length && !S.alumno.famFecha) checks.push(["w", t("cFam")]);
     if (S.sel["III.61"]) {
       if (etapaActual() === "INF") checks.push(["w", t("cPermInf")]);
       else if (!sel.some(n => n.nivel === "III" && n.r >= 71 && n.r <= 80)) checks.push(["w", t("cPermPlan")]);
