@@ -35,7 +35,8 @@ Además:
 ## Notas
 
 - Las sugerencias por perfil se basan en una guía de medidas de nivel II y III por perfiles de alumnado de un departamento de orientación, adaptada a la lista actual de ITACA 3. Los perfiles marcados con * son una propuesta propia. Son orientativas: cada medida debe valorarse para el alumno/a concreto.
-- El resumen de normativa de la aplicación (Decreto 104/2018 y Orden 20/2019) es orientativo: consulta siempre el texto vigente en el DOGV.
+- Con un curso de **Educación Infantil**, la aplicación muestra perfiles y ejemplos propios de la etapa (propuesta propia, marcados con *), incluidos los programas de estimulación cognitiva y del lenguaje de las instrucciones 2026-2027 (apartado 6.1.5.6), y señala como no aplicable la permanencia de un año más (Orden 20/2019, art. 30.1; en Infantil la prórroga es de nivel IV, art. 33).
+- El resumen de normativa de la aplicación (Decreto 104/2018, Orden 20/2019 modificada por la Orden 10/2023 e instrucciones 2026-2027) es orientativo: consulta siempre el texto vigente en el DOGV.
 
 ## Licencia
 
