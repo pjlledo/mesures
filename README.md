@@ -15,7 +15,7 @@ Se eligen las medidas de la lista de ITACA 3, se completan sus fechas, descripci
 
 ## Cómo se usa
 
-1. **Alumno/a**: nombre (o iniciales/NIA), curso, grupo, curso escolar y tutor/a. Opcionalmente, uno o varios perfiles (TDAH, TEA, dificultades de aprendizaje, recién llegado, absentismo, diversidad funcional…): la aplicación resalta las medidas habituales para ese perfil y un botón las premarca. También se puede anotar cuándo se informó a la familia y su opinión y la del alumno/a (Orden 20/2019, art. 10.4 y 10.5); estos datos solo salen en el PDF.
+1. **Alumno/a**: nombre (o iniciales/NIA), curso, grupo, curso escolar y tutor/a. Opcionalmente, uno o varios perfiles (TDAH, TEA, dificultades de aprendizaje, recién llegado, absentismo, diversidad funcional…): la aplicación resalta las medidas habituales para ese perfil y un botón las premarca.
 2. **Nivel II** y **Nivel III**: se marcan las medidas que se aplican. Cada medida tiene un botón **i** con una explicación y un ejemplo de aplicación, válido para cualquier etapa. Hay buscador y filtros (todas, elegidas, sugeridas). En las medidas «Otros» se escribe en qué consisten.
 3. **Detalles**: fecha de inicio y de fin, descripción, valoración y resultados de cada medida.
    - La fecha de inicio tiene accesos rápidos a **inicio de curso**, **2.º trimestre** y **3.er trimestre**, con las fechas del calendario escolar oficial del curso indicado (para 2026-2027, Resolución de 15 de junio de 2026: 9/9/2026 —14/9/2026 en FPA—, 7/1/2027 y 6/4/2027).
