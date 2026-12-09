@@ -787,7 +787,7 @@ window.I18N = {
     phResInf: "Evidencias de la observación y de la documentación pedagógica (Decreto 100/2022, art. 26)…",
     cFam: "No consta la fecha en que se informó a la familia (Orden 20/2019, art. 10.4).", fCurso: "Curso", fGrupo: "Grupo", fCursoEsc: "Curso escolar", fTutor: "Tutor/a",
     fCentro: "Centro educativo", fCentroHint: "Opcional. Solo aparece en el PDF y se recuerda para el próximo alumno/a.",
-    phCurso: "p. ej. 3º Primaria", phGrupo: "p. ej. A",
+    phCurso: "p. ej. 3º Primaria", elegirCurso: "— Elige el curso —", phGrupo: "p. ej. A",
     etapa: "Etapa detectada", etapas: {INF: "Infantil", PRI: "Primaria", ESO: "ESO", BACH: "Bachillerato", FP: "FP", FPA: "FPA"},
     perfilesH: "Perfil del alumno/a", opcional: "opcional",
     perfilesLead: "Marca uno o varios perfiles y la app resaltará las medidas que se suelen aplicar. Los perfiles no se guardan en el Excel ni en el PDF.",
@@ -866,7 +866,7 @@ window.I18N = {
     phResInf: "Evidències de l'observació i de la documentació pedagògica (Decret 100/2022, art. 26)…",
     cFam: "No consta la data en què es va informar la família (Ordre 20/2019, art. 10.4).", fCurso: "Curs", fGrupo: "Grup", fCursoEsc: "Curs escolar", fTutor: "Tutor/a",
     fCentro: "Centre educatiu", fCentroHint: "Opcional. Només apareix en el PDF i es recorda per al pròxim alumne/a.",
-    phCurso: "p. ex. 3r Primària", phGrupo: "p. ex. A",
+    phCurso: "p. ex. 3r Primària", elegirCurso: "— Tria el curs —", phGrupo: "p. ex. A",
     etapa: "Etapa detectada", etapas: {INF: "Infantil", PRI: "Primària", ESO: "ESO", BACH: "Batxillerat", FP: "FP", FPA: "FPA"},
     perfilesH: "Perfil de l'alumne/a", opcional: "opcional",
     perfilesLead: "Marca un o diversos perfils i l'aplicació destacarà les mesures que s'apliquen habitualment. Els perfils no es guarden en l'Excel ni en el PDF.",
@@ -2597,7 +2597,7 @@ window.PDFGEN = (function () {
           <input type="text" data-a="nombre" value="${esc(a.nombre)}" autocomplete="off">
           <span class="hint">${esc(t("fNombreHint"))}</span></label>
         <label class="f">${esc(t("fCurso"))}
-          <input type="text" data-a="curso" list="dlCursos" value="${esc(a.curso)}" placeholder="${esc(t("phCurso"))}" autocomplete="off">
+          <select data-a="curso">${opcionesCurso(a.curso)}</select>
           <span class="hint etapa" id="etapa">${et ? esc(t("etapa") + ": " + t("etapas")[et]) : ""}</span></label>
         <label class="f">${esc(t("fGrupo"))}
           <input type="text" data-a="grupo" value="${esc(a.grupo)}" placeholder="${esc(t("phGrupo"))}" autocomplete="off"></label>
@@ -2617,7 +2617,6 @@ window.PDFGEN = (function () {
         <label class="f">${esc(t("fFamOp"))}<textarea data-a="famOpinion" rows="2">${esc(a.famOpinion || "")}</textarea></label>
         <label class="f">${esc(t("fAlumOp"))}<textarea data-a="alumOpinion" rows="2">${esc(a.alumOpinion || "")}</textarea></label>
       </section>
-      <datalist id="dlCursos">${window.CURSOS[P.lang].map(c => `<option value="${esc(c)}">`).join("")}</datalist>
       <section class="card" style="margin-top:16px" aria-labelledby="hPerf">
         <h2 id="hPerf">${esc(t("perfilesH"))} <span class="chip">${esc(t("opcional"))}</span></h2>
         <p class="hint">${esc(t("perfilesLead"))}</p>
@@ -2626,6 +2625,16 @@ window.PDFGEN = (function () {
         <p class="fuente">${esc(t("perfilesFuente"))} * ${esc(t("perfilPropio"))}.</p>
       </section>`;
     pintarSugbar();
+  }
+
+  /* Desplegable de curso: un <select> normal (algunos navegadores integrados no muestran
+     las listas <datalist>). Si el curso guardado no está en la lista (p. ej. de un Excel
+     antiguo), se añade como opción para no perderlo. */
+  function opcionesCurso(actual) {
+    const lista = window.CURSOS[P.lang], v = String(actual || "");
+    const extra = v && !lista.includes(v) ? [v] : [];
+    return `<option value="">${esc(t("elegirCurso"))}</option>` +
+      [...extra, ...lista].map(c => `<option value="${esc(c)}"${c === v ? " selected" : ""}>${esc(c)}</option>`).join("");
   }
 
   function htmlPerfiles(et) {
