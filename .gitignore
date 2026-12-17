@@ -8,3 +8,6 @@
 !/CNAME
 !/wrangler.jsonc
 !/.assetsignore
+!/CLAUDE.md
+!/.claude/
+/.claude/settings.local.json
