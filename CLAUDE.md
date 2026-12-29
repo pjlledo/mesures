@@ -2,18 +2,18 @@
 
 App de un solo archivo (`index.html`) para diseñar las medidas de nivel II y III de ITACA 3 y exportarlas a Excel y PDF, en castellano y valenciano. Incluye jsPDF, jsPDF-AutoTable y JSZip incrustados: conserva sus avisos de licencia.
 
-- Ojo: `.gitignore` solo sube los archivos publicados. Según su comentario, Pedro guarda en local un código fuente (`src/`, `build.py`, `vendor/`…) que no está en el repo. Si cambias `index.html`, dilo en el PR para que Pedro actualice su copia local.
-- Decisiones de Pedro: sin apartado «Familia y alumno/a»; el curso es un `<select>`; responsables y barrera se guardan al final de la descripción del Excel (líneas «Responsables:» y «Barrera que aborda:»).
+- Ojo: `.gitignore` solo sube los archivos publicados. Según su comentario, se guarda en local un código fuente (`src/`, `build.py`, `vendor/`…) que no está en el repo. Si cambias `index.html`, dilo en el PR para que se actualice la copia local.
+- Decisiones de diseño: sin apartado «Familia y alumno/a»; el curso es un `<select>`; responsables y barrera se guardan al final de la descripción del Excel (líneas «Responsables:» y «Barrera que aborda:»).
 - Infantil: la permanencia de un año más no procede (Orden 20/2019, art. 30.1); allí la prórroga es de nivel IV (art. 33).
 
 ## Reglas de trabajo (para Claude)
 
-Mantiene el repo Pedro J. Lledó, orientador educativo en un CEIP de la Comunitat Valenciana. Las apps las usan docentes y orientadores, a menudo desde la red de Conselleria.
+Las apps las usan docentes y orientadores de la Comunitat Valenciana.
 
 ### Publicación
-- Trabaja siempre en una rama `claude/<tema>` y abre un pull request. Nunca hagas push ni merge a `main` salvo que Pedro lo pida expresamente: `main` se despliega solo en Cloudflare Workers.
-- Nada se publica ni se configura en orienteca.es (DNS, dominios, CNAME, rutas del Worker) sin permiso expreso de Pedro.
-- El enlace que se da a los centros es `https://<app>.pedro-lledo.workers.dev`: la red de Conselleria bloquea `*.orienteca.es`.
+- Trabaja siempre en una rama `claude/<tema>` y abre un pull request. Nunca hagas push ni merge a `main` salvo petición expresa de la persona responsable: `main` se despliega solo en Cloudflare Workers.
+- Nada se publica ni se configura en orienteca.es (DNS, dominios, CNAME, rutas del Worker) sin permiso expreso de la persona responsable.
+- El enlace que se da a los centros es el de `workers.dev`, no el de `orienteca.es`.
 - El hook `.claude/hooks/freno_publicacion.py` pide confirmación antes de push a `main`, merges, despliegues con wrangler, llamadas a la API de Cloudflare y cambios en CNAME, `wrangler.jsonc` o `.github/workflows`. No intentes esquivarlo.
 - El Worker publica los archivos de la raíz salvo los que lista `.assetsignore`. Si añades un archivo que no debe servirse, añádelo allí.
 
